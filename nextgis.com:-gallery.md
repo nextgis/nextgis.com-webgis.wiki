@@ -1,0 +1,27 @@
+Nice examples of Web GIS
+
+### Transport
+
+* Continuously updated bus routes from Openstreetmap - [trolleway.nextgis.ru](http://trolleway.nextgis.com/resource/1/display?base=osm-mapnik&lon=37.6383&lat=55.8004&angle=0&zoom=13&styles=101,102)
+
+### General geography
+
+* Physical geography of Tomsk region, Russia - [starprinterdemo.nextgis.com](http://starprinterdemo.nextgis.com/resource/5/display?base=osm-mapnik&lon=82.1228&lat=58.4765&angle=0&zoom=7&styles=25,26,27,28,57,63,59,12)
+
+### Forestry
+
+* Madagascar, forest data and classifed imagery - [worldforest.nextgis.com](http://worldforest.nextgis.com/resource/6/display?base=osm-mapnik&lon=48.4282&lat=-18.9000&angle=0&zoom=12&styles=36,29,27,18,20)
+* Georeferenced forest management maps for forests surrounding Ufa, Russia - [gisufa.nextgis.com](http://gisufa.nextgis.com/resource/1/display?base=osm-mapnik&lon=56.1264&lat=54.7207&angle=0&zoom=10&styles=23,20,16)
+
+### Municipal
+
+* Georeferenced raster city map, Fryazino, Russia - [mgisfryazino.nextgis.com](http://mgisfryazino.nextgis.com/resource/1/display?base=osm-mapnik&lon=38.0694&lat=55.9580&angle=0&zoom=14&styles=9,16)
+
+### Electoral
+
+* Russian Duma's electoral districts of 2016 - [duma2016.nextgis.com](http://duma2016.nextgis.com/resource/1/display)
+
+maybe
+
+* http://dianasanchez.nextgis.com/resource/11/display
+* http://vodhoz.nextgis.com/resource/128/display
