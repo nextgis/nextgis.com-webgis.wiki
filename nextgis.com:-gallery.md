@@ -13,6 +13,10 @@ Nice examples of Web GIS
 * Madagascar, forest data and classifed imagery - [worldforest.nextgis.com](http://worldforest.nextgis.com/resource/6/display?base=osm-mapnik&lon=48.4282&lat=-18.9000&angle=0&zoom=12&styles=36,29,27,18,20)
 * Georeferenced forest management maps for forests surrounding Ufa, Russia - [gisufa.nextgis.com](http://gisufa.nextgis.com/resource/1/display?base=osm-mapnik&lon=56.1264&lat=54.7207&angle=0&zoom=10&styles=23,20,16)
 
+### Protected and natural areas
+
+* Nikitsky Botanical Garden - [nikitasad.nextgis.com](http://nikitasad.nextgis.com/resource/1/display?base=osm-mapnik&lon=34.2336&lat=44.5103&angle=0&zoom=17&styles=9,7,11,3)
+
 ### Municipal
 
 * Georeferenced raster city map, Fryazino, Russia - [mgisfryazino.nextgis.com](http://mgisfryazino.nextgis.com/resource/1/display?base=osm-mapnik&lon=38.0694&lat=55.9580&angle=0&zoom=14&styles=9,16)
