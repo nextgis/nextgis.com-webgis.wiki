@@ -6,7 +6,7 @@ Nice examples of Web GIS
 
 ### General geography
 
-* Physical geography of Tomsk region, Russia - [starprinterdemo.nextgis.com](http://starprinterdemo.nextgis.com/resource/5/display?base=osm-mapnik&lon=82.1228&lat=58.4765&angle=0&zoom=7&styles=25,26,27,28,57,63,59,12)
+* Physical geography of Tomsk region, Russia - [starprinterdemo.nextgis.com](http://starprinterdemo.nextgis.com/resource/5/display?base=osm-mapnik&lon=82.1228&lat=58.4765&angle=0&zoom=7&styles=25,26,27,28,57,59,12)
 
 ### Forestry
 
