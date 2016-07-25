@@ -2,7 +2,7 @@ Nice examples of Web GIS
 
 ### Transport
 
-* Continuously updated bus routes from Openstreetmap - [trolleway.nextgis.ru](http://trolleway.nextgis.com/resource/1/display?base=osm-mapnik&lon=37.6383&lat=55.8004&angle=0&zoom=13&styles=101,102)
+* Continuously updated bus routes from Openstreetmap - [trolleway.nextgis.com](http://trolleway.nextgis.com/resource/1/display?base=osm-mapnik&lon=37.6383&lat=55.8004&angle=0&zoom=13&styles=101,102)
 
 ### General geography
 
