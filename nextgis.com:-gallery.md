@@ -16,7 +16,7 @@ Nice examples of Web GIS
 
 ### Protected and natural areas
 
-* Nikitsky Botanical Garden - [nikitasad.nextgis.com](http://nikitasad.nextgis.com/resource/1/display?base=osm-mapnik&lon=34.2336&lat=44.5103&angle=0&zoom=17&styles=9,7,11,3)
+* Nikitsky Botanical Garden - [nikitasad.nextgis.com](http://nikitasad.nextgis.com/resource/1/display?base=osm-mapnik&lon=34.2336&lat=44.5103&angle=0&zoom=17&styles=52,21,32,46)
 
 ### Municipal
 
