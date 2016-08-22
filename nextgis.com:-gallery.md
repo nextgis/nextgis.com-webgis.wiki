@@ -1,5 +1,9 @@
 Nice examples of Web GIS
 
+### Climate
+
+* Mujigae 2015 Storm Surge, SE China - [mujigae400.nextgis.com](http://mujigae400.nextgis.com/resource/1/display?base=osm-mapnik&lon=111.3715&lat=16.7216&angle=0&zoom=6&styles=13)
+
 ### Transport
 
 * Continuously updated bus routes from Openstreetmap - [trolleway.nextgis.com](http://trolleway.nextgis.com/resource/1/display?base=osm-mapnik&lon=37.6383&lat=55.8004&angle=0&zoom=13&styles=101,102)
