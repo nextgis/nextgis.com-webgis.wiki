@@ -8,6 +8,10 @@ Nice examples of Web GIS
 
 * Continuously updated bus routes from Openstreetmap - [trolleway.nextgis.com](http://trolleway.nextgis.com/resource/1/display?base=osm-mapnik&lon=37.6383&lat=55.8004&angle=0&zoom=13&styles=101,102)
 
+### Utilities
+
+* Asociación Administradora del Acueducto de Miravalles (Water, photos) - [geomapservice.nextgis.com](http://geomapservice.nextgis.com/resource/59/display?base=osm-mapnik&lon=-83.6844&lat=9.4127&angle=0&zoom=15&styles=48,50,52,54,58,61)
+
 ### General geography
 
 * Physical geography of Tomsk region, Russia - [starprinterdemo.nextgis.com](http://starprinterdemo.nextgis.com/resource/5/display?base=osm-mapnik&lon=82.1228&lat=58.4765&angle=0&zoom=7&styles=25,26,27,28,57,59,12)
