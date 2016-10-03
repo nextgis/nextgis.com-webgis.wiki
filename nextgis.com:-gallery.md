@@ -4,6 +4,10 @@ Nice examples of Web GIS
 
 * Mujigae 2015 Storm Surge, SE China - [mujigae400.nextgis.com](http://mujigae400.nextgis.com/resource/1/display?base=osm-mapnik&lon=111.3715&lat=16.7216&angle=0&zoom=6&styles=13)
 
+### Data collection
+
+* Wolf project [nwpwolfproject.nextgis.com](http://nwpwolfproject.nextgis.com/resource/83/display?base=osm-mapnik&lon=46.4461&lat=45.8613&angle=0&zoom=10&styles=69,75,76) (will be protected soon)
+
 ### Transport
 
 * Continuously updated bus routes from Openstreetmap - [trolleway.nextgis.com](http://trolleway.nextgis.com/resource/1/display?base=osm-mapnik&lon=37.6383&lat=55.8004&angle=0&zoom=13&styles=101,102)
