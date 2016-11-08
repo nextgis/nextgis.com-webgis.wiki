@@ -34,7 +34,7 @@ Nice examples of Web GIS
 ### Municipal
 
 * Georeferenced raster city map, Fryazino, Russia - [mgisfryazino.nextgis.com](http://mgisfryazino.nextgis.com/resource/1/display?base=osm-mapnik&lon=38.0694&lat=55.9580&angle=0&zoom=14&styles=9,16)
-* Municipal geographic information system for Kolomna, Moscow region, Russia - [kmrg.nextgis.com](http://kmrg.nextgis.com/resource/834/display?base=osm-mapnik&lon=38.9101&lat=55.1314&angle=0&zoom=11&styles=770,778,798)
+* Municipal geographic information system for Kolomna, Moscow region, Russia - [kmrg.nextgis.com](http://kmrg.nextgis.com/resource/922/display?base=osm-mapnik&lon=38.7080&lat=55.1062&angle=0&zoom=11&styles=861,1050)
 
 ### Electoral
 
