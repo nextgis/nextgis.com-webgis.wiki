@@ -40,6 +40,10 @@ Nice examples of Web GIS
 
 * Russian Duma's electoral districts of 2016 - [duma2016.nextgis.com](http://duma2016.nextgis.com/resource/1/display)
 
+### UAV
+
+* Beaver counts in Slobozhanskyi National Nature Park (Ukraine) - [gis-naturalist.nextgis.com](http://gis-naturalist.nextgis.com/resource/64/display?base=osm-mapnik&lon=35.2026&lat=50.0624&angle=0&zoom=21&styles=63,68)
+
 maybe
 
 * http://dianasanchez.nextgis.com/resource/11/display
