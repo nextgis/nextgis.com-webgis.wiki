@@ -43,6 +43,7 @@ Nice examples of Web GIS
 ### UAV
 
 * Beaver counts in Slobozhanskyi National Nature Park (Ukraine) - [gis-naturalist.nextgis.com](http://gis-naturalist.nextgis.com/resource/64/display?base=osm-mapnik&lon=35.2026&lat=50.0624&angle=0&zoom=21&styles=63,68)
+* Opendronemap example - [demo.nextgis.com](http://demo.nextgis.com/resource/75/display)
 
 maybe
 
