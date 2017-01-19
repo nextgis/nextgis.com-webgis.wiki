@@ -30,7 +30,7 @@ Nice examples of Web GIS
 
 * Nikitsky Botanical Garden - [nikitasad.nextgis.com](http://nikitasad.nextgis.com/resource/1/display?base=osm-mapnik&lon=34.2336&lat=44.5103&angle=0&zoom=17&styles=52,21,32,46)
 * Visimsky Zapovednik (Nature Reserve) - [jsokol.nextgis.com](http://jsokol.nextgis.com/resource/7/display?base=osm-mapnik&lon=59.5825&lat=57.4051&angle=0&zoom=11&styles=16,24,74,47,43,107)
-* Dagestansky Zapovednik (Nature Reserve) - [dagzapoved.nextgis.com](http://dagzapoved.nextgis.com/resource/117/display)
+* Dagestansky Zapovednik (Nature Reserve) - [dagzapoved.nextgis.com](http://dagzapoved.nextgis.com/resource/117/display) (+ map [integrated](http://www.dagzapoved.ru/ru/node/48) in a website)
 
 ### Municipal
 
