@@ -6,7 +6,7 @@ Nice examples of Web GIS
 
 ### Data collection
 
-* Wolf project [nwpwolfproject.nextgis.com](http://nwpwolfproject.nextgis.com/resource/83/display?base=osm-mapnik&lon=46.4461&lat=45.8613&angle=0&zoom=10&styles=69,75,76) (will be protected soon)
+* Wolf project [nwpwolfproject.nextgis.com](http://nwpwolfproject.nextgis.com/resource/83/display?base=osm-mapnik&lon=46.4461&lat=45.8613&angle=0&zoom=10&styles=69,75,76) (password protected, ask Maxim for password)
 
 ### Transport
 
